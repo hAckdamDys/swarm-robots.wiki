@@ -38,9 +38,9 @@
 0 0 1 1 9(1) 5 0
 0 0 6 0 0 0 0
 0 0 0 0 0 0 4
+```
 
 TODO: 
 realized that robots need to be on separated layer and even thought this is real grid of map, each robot needs to have its own map
-```
 
 
